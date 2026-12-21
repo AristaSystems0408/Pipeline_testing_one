@@ -1,3 +1,14 @@
+# WordPress secrets & runtime files (NEVER commit these)
+wp-config.php
+.env
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/backup*/
+*.sql
+*.sql.gz
+*.zip
+
 # OS & Editor files
 .DS_Store
 Thumbs.db
@@ -5,7 +16,3 @@ desktop.ini
 *.log
 .vscode/
 .idea/
-
-# Node / Build artifacts (if any)
-node_modules/
-dist/
