@@ -1,0 +1,6109 @@
+{
+  "api_version": 1,
+  "generated_at": "2026-12-21T06:20:34+00:00",
+  "product_type": {
+    "key": "baby-food",
+    "name": "Baby Food",
+    "heading": "Baby Food Comparison",
+    "description": ""
+  },
+  "data_as_of": "2026-10-16",
+  "notes": {
+    "notice": {
+      "title": "What this can't tell you",
+      "text": "Most baby food contains traces of heavy metals, and the amount differs from product to product. No brand comparison can confirm exact heavy metals levels per product. Utilize the 'check a batch' feature to assess heavy metal levels by brand and batch."
+    },
+    "legend": "'Not yet verified' means we have not been able to confirm this information yet.",
+    "price": "Prices are single-retailer snapshots taken in October 2026 and vary by store, plan and pack size.",
+    "footer": "Brand names identify products and do not imply endorsement. Pages change and we may have missed something. See an error? Tell us and we will review it.",
+    "disclaimer": "General information, not medical advice: ask your pediatrician before switching.",
+    "results": "Ranked on one thing at a time; this does not say which product is best.",
+    "links": [
+      {
+        "label": "Choosing a Baby Food",
+        "url": "https://www.futurefeeding.com/baby-food-comparison/choosing-baby-food/",
+        "description": "A practical guide to baby food types and what to discuss with your pediatrician.",
+        "cta": "Read our guide on choosing a baby food"
+      },
+      {
+        "label": "How we built this comparison",
+        "url": "https://www.futurefeeding.com/baby-food-comparison/how-we-built-the-baby-food-comparison/",
+        "description": "Nutrients and ingredients come from product labels. Testing facts come from brand pages unless marked otherwise. Prices show the retailer and date seen. We checked FDA recall notices before publishing.",
+        "cta": "Read our editorial standards"
+      }
+    ]
+  },
+  "wording": {
+    "tab_compare": "Compare",
+    "tab_lookup": "Check a batch",
+    "tab_glossary": "Nutrients Explained",
+    "tab_recalls": "Recalls",
+    "step_group": "Choose a {tool} type",
+    "step_filters": "Only show products that are",
+    "step_ranking": "What matters most to you?",
+    "filter_help": "Numbers show how many products match if you add that choice.",
+    "pick_none": "Select up to {max} to compare side by side.",
+    "pick_some": "{n} of {max} selected. You can add {more} more.",
+    "pick_full": "{max} of {max} selected. Remove one to add another.",
+    "limit_reached": "You can compare up to {max} products. Remove one first.",
+    "count_one": "{n} product",
+    "count_many": "{n} products",
+    "no_match": "No product matches these filters. Remove a filter to see more.",
+    "unranked_head": "Not ranked for this ({n})",
+    "unranked_why": "We could not rank these on this topic; the reason is shown on each.",
+    "btn_compare": "Compare",
+    "btn_details": "Details",
+    "link_brand": "Open the brand's page",
+    "summary_count": "{found} of {total} verified",
+    "summary_none": "Not yet verified",
+    "summary_all": "Show all {n} testing facts",
+    "bar_selected": "{n} selected: {names}",
+    "bar_button": "See side by side",
+    "table_heading": "Compare details side by side",
+    "table_diff": "Show only difference",
+    "table_brand": "Brand",
+    "table_empty": "Tick \"Compare\" on up to {max} products to see them side by side.",
+    "rows_hidden": "{n} rows are the same for all and are hidden.",
+    "btn_remove": "Remove",
+    "show_all": "Show all",
+    "show_less": "Show less",
+    "second_title": "Want a second opinion?",
+    "second_intro": "Copy this prompt, paste it into the AI assistant you like, and fill in the [PASTE ...] parts with what you are comparing.",
+    "second_copy": "Copy prompt",
+    "second_copied": "Copied",
+    "second_show": "See the full prompt",
+    "second_prompt": "I'm a parent using the baby food comparison tool on futurefeeding.com, an editorial site supported by Little Spoon (a baby and toddler food company whose own product, Babyblends, appears in the tool). I'd like a skeptical second opinion on what the tool shows me. Please act as a neutral, evidence-focused reviewer, not a salesperson.\n\nHow the tool works: it lists 11 baby foods, one representative product per brand, matched as closely as possible to a Stage 1 pear pur\u00e9e, so the specific products are not all identical (for example, apple versus pear, or cups versus jars versus pouches). I can filter to organic only and sort by one thing at a time: lowest price, lowest sugar, simplest ingredients, batch test results, or transparency and testing. I can pick up to 4 products and compare them side by side, with an option to show only differences. The comparison covers the product details, what's on the label, cost (price per container and per ounce), what each brand publishes about testing and certification, and recall history over the last two years. Status labels are Found, Not found, Not yet verified and Alert. Prices come from one retailer listing per brand on a stated date. Nutrients and ingredients come from product labels, and testing facts come from brand pages unless marked otherwise. The tool says rankings do not mean any product is best, and that it can't confirm exact heavy metal levels for any product. It has a separate \"Check a batch\" feature for batch-level testing.\n\nWhat I'm comparing: [PASTE the product names, filters, sort order, and the details the tool showed, or describe your screenshots]\n\nAbout my baby (optional): [age, what stage of solids we're on, allergies, anything my pediatrician has said]\n\nWhat makes me skeptical (optional): [your concern]\n\nPlease:\n1. Tell me which things the tool shows can be verified independently and how: the product label, the manufacturer's website, published lab or lot test results, the FDA's recall notices and its work on heavy metals in baby food, and independent testing reports. Include links where you can.\n2. Point out where the tool's design could mislead me: only one product per brand is compared, products differ in flavor and format, prices come from a single retailer, price per ounce and price per 100 kcal can rank products differently, sorting is by one factor at a time, \"Not yet verified\" is different from \"Not found,\" missing information can look like a negative, testing claims often come from the brands themselves, and the sponsor's own product is included.\n3. Explain what the tool can't tell me: heavy metal levels in a specific jar or pouch, how a brand's other products compare, whether a product suits my baby's stage, texture needs or allergies, and what it costs over time.\n4. Check any claims about ingredients, organic certification, testing and recalls against primary sources. If you can't confirm something, say so instead of guessing.\n5. Give me a short list of questions to ask my pediatrician and each manufacturer, such as whether they test each lot for heavy metals, what limits they use, which lab does the testing, and whether results are published.\n\nDon't pick a \"best\" baby food. Be clear about what you're unsure of, and remind me to check feeding decisions, especially for allergies and new foods, with my pediatrician.",
+    "range_legend": "Each bar shows where an amount per 100 kcal sits against published ranges. A position is not a score: a higher number is not a better one.",
+    "range_fda_name": "FDA",
+    "range_eu_name": "EU",
+    "range_fda_legend": "FDA range (the US requirement)",
+    "range_eu_legend": "EU range (shown for context, not a US requirement)",
+    "range_fda_source": "",
+    "range_eu_source": "",
+    "range_within": "Within {source} range",
+    "range_below": "Below {source} minimum ({n})",
+    "range_none": "No {source} range for this row",
+    "range_no_max": "no max",
+    "range_above": "Above {source} maximum ({n})",
+    "lookup_intro": "Some brands publish test results for each batch. Find the batch or lot code on the package, then look it up on the brand's page. A result describes that one batch only.",
+    "glossary_intro": "What the nutrients and ingredients on these labels are, and why they are used. General information, not medical advice.",
+    "term_what": "What it is:",
+    "term_why": "What it does:",
+    "recalls_brand": "Brand",
+    "recalls_product": "Product",
+    "recalls_when": "When",
+    "recalls_reason": "Reason",
+    "recalls_notice": "Notice",
+    "recalls_link": "Here"
+  },
+  "groups": [],
+  "filters": [
+    {
+      "key": "organic",
+      "label": "Organic"
+    }
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "label": "The product",
+      "description": "Not all products are exactly the same ingredient profile as brands offer varying products and flavor profiles. We attempted to account for this by picking products that were most similar.",
+      "note": "",
+      "attributes": [
+        {
+          "key": "product",
+          "label": "Product",
+          "note": "",
+          "definition": "The product used for this brand, matched as closely as possible to a Stage 1 pear pur\u00e9e.",
+          "value_type": "text",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "stage",
+          "label": "Stage",
+          "note": "",
+          "definition": "",
+          "value_type": "text",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "package",
+          "label": "Package",
+          "note": "",
+          "definition": "",
+          "value_type": "text",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "storage",
+          "label": "Storage",
+          "note": "",
+          "definition": "",
+          "value_type": "text",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "refrigerated",
+          "label": "Refrigerated",
+          "note": "",
+          "definition": "",
+          "value_type": "yesno",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "off-market",
+          "label": "Off the market",
+          "note": "",
+          "definition": "",
+          "value_type": "yesno",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        }
+      ]
+    },
+    {
+      "key": "label",
+      "label": "On the label",
+      "description": "Selected nutrients, as listed on the label.",
+      "note": "",
+      "attributes": [
+        {
+          "key": "organic",
+          "label": "USDA Organic",
+          "note": "",
+          "definition": "",
+          "value_type": "yesno",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "non-gmo",
+          "label": "Non-GMO",
+          "note": "",
+          "definition": "",
+          "value_type": "yesno",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "ingredients",
+          "label": "Ingredients",
+          "note": "",
+          "definition": "",
+          "value_type": "text",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "ingredient-count",
+          "label": "Number of ingredients",
+          "note": "",
+          "definition": "",
+          "value_type": "number",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "serving",
+          "label": "Serving size",
+          "note": "",
+          "definition": "",
+          "value_type": "number",
+          "unit": "g",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "calories",
+          "label": "Calories",
+          "note": "",
+          "definition": "",
+          "value_type": "number",
+          "unit": "kcal",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "fat",
+          "label": "Total fat",
+          "note": "",
+          "definition": "",
+          "value_type": "number",
+          "unit": "g",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "sat-fat",
+          "label": "Saturated fat",
+          "note": "",
+          "definition": "",
+          "value_type": "number",
+          "unit": "g",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "sodium",
+          "label": "Sodium",
+          "note": "",
+          "definition": "",
+          "value_type": "number",
+          "unit": "mg",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "carbs",
+          "label": "Total carbohydrate",
+          "note": "",
+          "definition": "",
+          "value_type": "number",
+          "unit": "g",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "fiber",
+          "label": "Dietary fiber",
+          "note": "",
+          "definition": "",
+          "value_type": "number",
+          "unit": "g",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "sugars",
+          "label": "Total sugars",
+          "note": "",
+          "definition": "",
+          "value_type": "number",
+          "unit": "g",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "added-sugars",
+          "label": "Added sugars",
+          "note": "",
+          "definition": "",
+          "value_type": "number",
+          "unit": "g",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "protein",
+          "label": "Protein",
+          "note": "",
+          "definition": "",
+          "value_type": "number",
+          "unit": "g",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "iron",
+          "label": "Iron",
+          "note": "",
+          "definition": "",
+          "value_type": "number",
+          "unit": "mg",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "calcium",
+          "label": "Calcium",
+          "note": "",
+          "definition": "",
+          "value_type": "text",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "potassium",
+          "label": "Potassium",
+          "note": "",
+          "definition": "",
+          "value_type": "text",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "vitamin-d",
+          "label": "Vitamin D",
+          "note": "",
+          "definition": "",
+          "value_type": "text",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "vitamin-c",
+          "label": "Vitamin C",
+          "note": "",
+          "definition": "",
+          "value_type": "text",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "zinc",
+          "label": "Zinc",
+          "note": "",
+          "definition": "",
+          "value_type": "number",
+          "unit": "mg",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "other-nutrients",
+          "label": "Other nutrients",
+          "note": "",
+          "definition": "",
+          "value_type": "text",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        }
+      ]
+    },
+    {
+      "key": "testing",
+      "label": "Transparency & testing",
+      "description": "What each brand publishes about testing and certification.",
+      "note": "",
+      "attributes": [
+        {
+          "key": "lot-lookup",
+          "label": "Results you can look up by batch",
+          "note": "",
+          "definition": "Whether the brand's own page lets you look up test results for a specific batch or lot.",
+          "value_type": "finding",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "lab-limit",
+          "label": "Lab limit stated",
+          "note": "",
+          "definition": "The smallest amount the lab can report. Results below it show as non-detect.",
+          "value_type": "finding",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "own-limits",
+          "label": "Own limits published",
+          "note": "",
+          "definition": "Maximum levels the brand sets itself, with numbers, rather than citing FDA or EU benchmarks.",
+          "value_type": "finding",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "beyond-law",
+          "label": "Publishes beyond the law",
+          "note": "",
+          "definition": "Results beyond what California requires: products the law does not cover, or results from before 2025.",
+          "value_type": "finding",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "certification",
+          "label": "Independent certification",
+          "note": "",
+          "definition": "A contaminant certification from an outside group, as the brand or certifier states it.",
+          "value_type": "finding",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "non-metal",
+          "label": "Pesticide and plasticizer results",
+          "note": "",
+          "definition": "Standards or results for contaminants other than metals, not just a claim that testing happens.",
+          "value_type": "finding",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        }
+      ]
+    },
+    {
+      "key": "recalls",
+      "label": "Recalls",
+      "description": "Recall history over the last three years.",
+      "note": "",
+      "attributes": [
+        {
+          "key": "recall",
+          "label": "Baby food recall in the last 3 years",
+          "note": "",
+          "definition": "Recalls we found for the brand's baby foods. Not yet checked against FDA's database for other brands.",
+          "value_type": "finding",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        }
+      ]
+    },
+    {
+      "key": "cost",
+      "label": "Price",
+      "description": "What each product costs.",
+      "note": "",
+      "attributes": [
+        {
+          "key": "package-price",
+          "label": "Price per container",
+          "note": "",
+          "definition": "",
+          "value_type": "price",
+          "unit": "$",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "package-size",
+          "label": "Ounces per container",
+          "note": "",
+          "definition": "",
+          "value_type": "number",
+          "unit": "oz",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "price-oz",
+          "label": "Price per ounce",
+          "note": "",
+          "definition": "",
+          "value_type": "price",
+          "unit": "$/oz",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "price-100kcal",
+          "label": "Price per 100 kcal",
+          "note": "",
+          "definition": "",
+          "value_type": "price",
+          "unit": "$/100 kcal",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": false
+        },
+        {
+          "key": "sold",
+          "label": "Where it is sold",
+          "note": "",
+          "definition": "",
+          "value_type": "text",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": false
+        }
+      ]
+    },
+    {
+      "key": "lot",
+      "label": "Check a batch",
+      "description": "Look up test results by batch.",
+      "note": "Parts per billion (ppb): results are in ppb. One ppb is one part of the metal in a billion parts of food.\nNon-detect: \"Non-detect\" or \"<5\" means the lab found less than its reporting limit, not none at all. A lower limit tells you more.\nWhat to compare with: FDA's action level for lead in baby food is 10 ppb for most fruit, vegetable and mixed pur\u00e9es and 20 ppb for single-ingredient root vegetables and dry infant cereals. See [FDA's Closer to Zero page](https://www.fda.gov/food/environmental-contaminants-food/closer-zero-reducing-childhood-exposure-contaminants-foods).",
+      "attributes": [
+        {
+          "key": "lookup-url",
+          "label": "Where to look",
+          "note": "",
+          "definition": "",
+          "value_type": "link",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "lookup-how",
+          "label": "What to know",
+          "note": "",
+          "definition": "",
+          "value_type": "text",
+          "unit": "",
+          "options": [],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        },
+        {
+          "key": "lookup-access",
+          "label": "Access",
+          "note": "",
+          "definition": "",
+          "value_type": "choice",
+          "unit": "",
+          "options": [
+            "Open access",
+            "Code needed",
+            "Not yet verified"
+          ],
+          "evidence": false,
+          "alert_evidence": true,
+          "in_details": true
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "key": "babyblends-stage-1-pear-single-ingredient-organic",
+      "name": "Babyblends Stage 1 Pear (single ingredient, organic)",
+      "short_name": "Little Spoon",
+      "brand": {
+        "key": "little-spoon",
+        "name": "Little Spoon",
+        "short_name": "Little Spoon",
+        "website": "",
+        "logo": "",
+        "is_house_brand": true
+      },
+      "group": null,
+      "color": "",
+      "base": "",
+      "values": {
+        "product": {
+          "display": "Babyblends Stage 1 Pear (single ingredient, organic)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "stage": {
+          "display": "Stage 1, 6+ months (product page)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package": {
+          "display": "Tub, 4 oz",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "storage": {
+          "display": "Perishable: keep refrigerated",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "refrigerated": {
+          "display": "Yes",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "off-market": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "organic": {
+          "display": "Yes",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-gmo": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredients": {
+          "display": "Pear*. *Organic",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredient-count": {
+          "display": "",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "serving": {
+          "display": "",
+          "number": 113,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calories": {
+          "display": "",
+          "number": 70,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sat-fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sodium": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "carbs": {
+          "display": "",
+          "number": 17,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fiber": {
+          "display": "",
+          "number": 4,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sugars": {
+          "display": "",
+          "number": 11,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "added-sugars": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "protein": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "iron": {
+          "display": "",
+          "number": 0.2,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calcium": {
+          "display": "4% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "potassium": {
+          "display": "15% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "vitamin-d": {
+          "display": "0% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lot-lookup": {
+          "display": "Yes. Find your product by name; no lot code needed",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lab-limit": {
+          "display": "2 ppb",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "own-limits": {
+          "display": "Yes: lead, arsenic, cadmium and mercury",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "beyond-law": {
+          "display": "Yes: also publishes infant formula",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "certification": {
+          "display": "Clean Label Project Purity Award (brand states)",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-metal": {
+          "display": "Yes: pesticides, glyphosate, plasticizers",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "recall": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-price": {
+          "display": "",
+          "number": 3.32,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-size": {
+          "display": "",
+          "number": 4,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-oz": {
+          "display": "",
+          "number": 0.83,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-100kcal": {
+          "display": "",
+          "number": 4.7429,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sold": {
+          "display": "littlespoon.com by subscription; a select assortment at Target stores (Little Spoon, April 2026)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-url": {
+          "display": "https://www.littlespoon.com/testing-hub",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-how": {
+          "display": "Find your product by scrolling the catalog or searching by name; no lot code is required (Little Spoon, April 2026).",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-access": {
+          "display": "Open access",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        }
+      }
+    },
+    {
+      "key": "1st-foods-natural-pear-stage-1-jar",
+      "name": "1st Foods Natural Pear (Stage 1, jar)",
+      "short_name": "Gerber",
+      "brand": {
+        "key": "gerber",
+        "name": "Gerber",
+        "short_name": "Gerber",
+        "website": "",
+        "logo": "",
+        "is_house_brand": false
+      },
+      "group": null,
+      "color": "",
+      "base": "",
+      "values": {
+        "product": {
+          "display": "1st Foods Natural Pear (Stage 1, jar)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "stage": {
+          "display": "Stage 1, supported sitter, around 6 months (brand page)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package": {
+          "display": "Jar, 4 oz",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "storage": {
+          "display": "Refrigerate leftovers up to 2 days",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "refrigerated": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "off-market": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "organic": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-gmo": {
+          "display": "Yes",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredients": {
+          "display": "Pears, Vitamin C (Ascorbic Acid)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredient-count": {
+          "display": "",
+          "number": 2,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "serving": {
+          "display": "",
+          "number": 113,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calories": {
+          "display": "",
+          "number": 70,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sodium": {
+          "display": "",
+          "number": 5,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "carbs": {
+          "display": "",
+          "number": 18,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fiber": {
+          "display": "",
+          "number": 3,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sugars": {
+          "display": "",
+          "number": 12,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "added-sugars": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "protein": {
+          "display": "",
+          "number": 0.5,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "iron": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calcium": {
+          "display": "10 mg (4% DV)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "potassium": {
+          "display": "130 mg (15% DV)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "vitamin-d": {
+          "display": "Not a significant source",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "vitamin-c": {
+          "display": "14 mg (25% DV)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lot-lookup": {
+          "display": "Yes, by UPC and batch number",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lab-limit": {
+          "display": "1 ppb",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "own-limits": {
+          "display": "No limits of its own found",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "beyond-law": {
+          "display": "Matches the law's start date",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "certification": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-metal": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "recall": {
+          "display": "Recall found: Arrowroot Biscuits, January 2026",
+          "number": null,
+          "finding": "alert",
+          "basis": "Possible soft plastic or paper pieces from a flour supplier. Gerber says no other products were affected.",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-price": {
+          "display": "",
+          "number": 1.27,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-size": {
+          "display": "",
+          "number": 4,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-oz": {
+          "display": "",
+          "number": 0.3175,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-100kcal": {
+          "display": "",
+          "number": 1.8143,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sold": {
+          "display": "HEB; Target lists Gerber pear tubs",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-url": {
+          "display": "https://www.gerber.com/tet",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-how": {
+          "display": "Results by UPC and batch number; Gerber also points to a QR code on the package.",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-access": {
+          "display": "Code needed",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        }
+      }
+    },
+    {
+      "key": "organics-clearly-crafted-stage-1-pears-jar",
+      "name": "Organics Clearly Crafted Stage 1 Pears (jar)",
+      "short_name": "Happy Baby",
+      "brand": {
+        "key": "happy-baby-happy-family-organics",
+        "name": "Happy Baby (Happy Family Organics)",
+        "short_name": "Happy Baby",
+        "website": "",
+        "logo": "",
+        "is_house_brand": false
+      },
+      "group": null,
+      "color": "",
+      "base": "",
+      "values": {
+        "product": {
+          "display": "Organics Clearly Crafted Stage 1 Pears (jar)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "stage": {
+          "display": "Stage 1 (retailer listing)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package": {
+          "display": "Jar, 4 oz",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "refrigerated": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "off-market": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "organic": {
+          "display": "Yes",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-gmo": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredients": {
+          "display": "Organic Pear Puree, <1% of: Organic Lemon Juice Concentrate, Ascorbic Acid to Preserve Freshness",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredient-count": {
+          "display": "",
+          "number": 3,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "serving": {
+          "display": "",
+          "number": 113,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calories": {
+          "display": "",
+          "number": 70,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sat-fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sodium": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "carbs": {
+          "display": "",
+          "number": 16,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fiber": {
+          "display": "",
+          "number": 3,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sugars": {
+          "display": "",
+          "number": 11,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "added-sugars": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "protein": {
+          "display": "",
+          "number": 0.5,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "iron": {
+          "display": "",
+          "number": 0.2,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calcium": {
+          "display": "2% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "potassium": {
+          "display": "15% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "vitamin-d": {
+          "display": "0% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lot-lookup": {
+          "display": "Yes, with the best-by date or product name",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lab-limit": {
+          "display": "No limit found on pages reviewed",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "own-limits": {
+          "display": "No limits of its own found",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "beyond-law": {
+          "display": "Matches the law's start date",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "certification": {
+          "display": "Clean Label Project Purity Award (brand states)",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-metal": {
+          "display": "Claims only, no results found",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "recall": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-price": {
+          "display": "",
+          "number": 1.62,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-size": {
+          "display": "",
+          "number": 4,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-oz": {
+          "display": "",
+          "number": 0.405,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-100kcal": {
+          "display": "",
+          "number": 2.3143,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sold": {
+          "display": "HEB; Whole Foods and ShopRite also list it",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-url": {
+          "display": "https://www.happyfamilyorganics.com/product-finder-results/",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-how": {
+          "display": "Happy Family's product checker.",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-access": {
+          "display": "Code needed",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        }
+      }
+    },
+    {
+      "key": "organic-stage-1-apples-jar",
+      "name": "Organic Stage 1 Apples (jar)",
+      "short_name": "Earth's Best",
+      "brand": {
+        "key": "earths-best",
+        "name": "Earth's Best",
+        "short_name": "Earth's Best",
+        "website": "",
+        "logo": "",
+        "is_house_brand": false
+      },
+      "group": null,
+      "color": "",
+      "base": "",
+      "values": {
+        "product": {
+          "display": "Organic Stage 1 Apples (jar)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "stage": {
+          "display": "Stage 1 (retailer listing)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package": {
+          "display": "Jar, 4 oz",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "refrigerated": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "off-market": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "organic": {
+          "display": "Yes",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-gmo": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredients": {
+          "display": "Organic Apple Puree Concentrate, Water, Ascorbic Acid, Citric Acid",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredient-count": {
+          "display": "",
+          "number": 4,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "serving": {
+          "display": "",
+          "number": 113,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calories": {
+          "display": "",
+          "number": 80,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sat-fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sodium": {
+          "display": "",
+          "number": 10,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "carbs": {
+          "display": "",
+          "number": 18,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fiber": {
+          "display": "",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sugars": {
+          "display": "",
+          "number": 15,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "added-sugars": {
+          "display": "",
+          "number": 3,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "protein": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "iron": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calcium": {
+          "display": "4% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "potassium": {
+          "display": "10% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "vitamin-d": {
+          "display": "60% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lot-lookup": {
+          "display": "Yes, a report for each product and date code",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lab-limit": {
+          "display": "No limit found on pages reviewed",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "own-limits": {
+          "display": "No limits of its own found",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "beyond-law": {
+          "display": "Matches the law's scope",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "certification": {
+          "display": "Not found on pages reviewed",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-metal": {
+          "display": "Claims only, no results found",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "recall": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-price": {
+          "display": "",
+          "number": 2.09,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-size": {
+          "display": "",
+          "number": 4,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-oz": {
+          "display": "",
+          "number": 0.5225,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-100kcal": {
+          "display": "",
+          "number": 2.6125,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sold": {
+          "display": "Lincoln Market; other retailers not confirmed",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-url": {
+          "display": "https://www.earthsbest.com/producttesting",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-how": {
+          "display": "Search by product.",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-access": {
+          "display": "Code needed",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        }
+      }
+    },
+    {
+      "key": "organics-stage-1-pear-jar",
+      "name": "Organics Stage 1 Pear (jar)",
+      "short_name": "Beech-Nut",
+      "brand": {
+        "key": "beech-nut",
+        "name": "Beech-Nut",
+        "short_name": "Beech-Nut",
+        "website": "",
+        "logo": "",
+        "is_house_brand": false
+      },
+      "group": null,
+      "color": "",
+      "base": "",
+      "values": {
+        "product": {
+          "display": "Organics Stage 1 Pear (jar)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "stage": {
+          "display": "Stage 1, about 4 months (retailer listing)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package": {
+          "display": "Jar, 4 oz",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "storage": {
+          "display": "Refrigerate after opening; use within 3 days",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "refrigerated": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "off-market": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "organic": {
+          "display": "Yes",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-gmo": {
+          "display": "Yes",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredients": {
+          "display": "Organic Pears",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredient-count": {
+          "display": "",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "serving": {
+          "display": "",
+          "number": 113,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calories": {
+          "display": "",
+          "number": 70,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sat-fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sodium": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "carbs": {
+          "display": "",
+          "number": 17,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fiber": {
+          "display": "",
+          "number": 3,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sugars": {
+          "display": "",
+          "number": 11,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "added-sugars": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "protein": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "iron": {
+          "display": "",
+          "number": 0.2,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calcium": {
+          "display": "4% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "potassium": {
+          "display": "20% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "vitamin-d": {
+          "display": "0% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lot-lookup": {
+          "display": "Yes, via the package QR code or results page",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lab-limit": {
+          "display": "5 ppb",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "own-limits": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "beyond-law": {
+          "display": "Matches the law's start date",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "certification": {
+          "display": "Clean Label Project awards (brand states)",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-metal": {
+          "display": "Metals results only found",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "recall": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-price": {
+          "display": "",
+          "number": 1.56,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-size": {
+          "display": "",
+          "number": 4,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-oz": {
+          "display": "",
+          "number": 0.39,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-100kcal": {
+          "display": "",
+          "number": 2.2286,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sold": {
+          "display": "HEB; Fred Meyer and Harris Teeter list the 10-count",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-url": {
+          "display": "https://www.beechnut.com/product-testing-results/",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-how": {
+          "display": "Scan the QR code on the package, or use the results page.",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-access": {
+          "display": "Code needed",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        }
+      }
+    },
+    {
+      "key": "stage-1-just-peaches-pouch",
+      "name": "Stage 1 Just Peaches (pouch)",
+      "short_name": "Plum Organics",
+      "brand": {
+        "key": "plum-organics",
+        "name": "Plum Organics",
+        "short_name": "Plum Organics",
+        "website": "",
+        "logo": "",
+        "is_house_brand": false
+      },
+      "group": null,
+      "color": "",
+      "base": "",
+      "values": {
+        "product": {
+          "display": "Stage 1 Just Peaches (pouch)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "stage": {
+          "display": "Stage 1, 4+ months (retailer listing)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package": {
+          "display": "Pouch, 3.5 oz",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "storage": {
+          "display": "Refrigerate after opening; use within 24 hours; do not microwave the pouch",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "refrigerated": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "off-market": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "organic": {
+          "display": "Yes",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-gmo": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredients": {
+          "display": "Organic Peach Puree",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredient-count": {
+          "display": "",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "serving": {
+          "display": "",
+          "number": 99,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calories": {
+          "display": "",
+          "number": 50,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fat": {
+          "display": "",
+          "number": 0.5,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sat-fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sodium": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "carbs": {
+          "display": "",
+          "number": 11,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fiber": {
+          "display": "",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sugars": {
+          "display": "",
+          "number": 9,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "added-sugars": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "protein": {
+          "display": "",
+          "number": 0.5,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "iron": {
+          "display": "",
+          "number": 0.2,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calcium": {
+          "display": "4 mg (2% DV)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "potassium": {
+          "display": "172 mg (25% DV)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "vitamin-d": {
+          "display": "0 mcg (0% DV)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lot-lookup": {
+          "display": "Yes. Open table, no code needed",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lab-limit": {
+          "display": "1 ppb",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "own-limits": {
+          "display": "No limits of its own found",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "beyond-law": {
+          "display": "Yes: published 2024 results early",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "certification": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-metal": {
+          "display": "Claims only, no results found",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "recall": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-price": {
+          "display": "",
+          "number": 1.38,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-size": {
+          "display": "",
+          "number": 3.5,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-oz": {
+          "display": "",
+          "number": 0.3943,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-100kcal": {
+          "display": "",
+          "number": 2.76,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sold": {
+          "display": "HEB (not every store); Food 4 Less and Harris Teeter also list it",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-url": {
+          "display": "https://www.plumorganics.com/heavy-metals-test-results-for-pouches/",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-how": {
+          "display": "An open table listing each batch by best-before date and UPC.",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-access": {
+          "display": "Open access",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        }
+      }
+    },
+    {
+      "key": "organic-stage-2-pear-fruit-blend-pear-with-ginger-cold-pressed-pouch",
+      "name": "Organic Stage 2 Pear Fruit Blend, Pear with Ginger (cold-pressed pouch)",
+      "short_name": "Once Upon a Farm",
+      "brand": {
+        "key": "once-upon-a-farm",
+        "name": "Once Upon a Farm",
+        "short_name": "Once Upon a Farm",
+        "website": "",
+        "logo": "",
+        "is_house_brand": false
+      },
+      "group": null,
+      "color": "",
+      "base": "",
+      "values": {
+        "product": {
+          "display": "Organic Stage 2 Pear Fruit Blend, Pear with Ginger (cold-pressed pouch)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "stage": {
+          "display": "Stage 2 (product name)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package": {
+          "display": "Pouch, 3.2 oz",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "refrigerated": {
+          "display": "Yes",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "off-market": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "organic": {
+          "display": "Yes",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-gmo": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredients": {
+          "display": "Organic Pear, Organic Ginger",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredient-count": {
+          "display": "",
+          "number": 2,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "serving": {
+          "display": "",
+          "number": 91,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calories": {
+          "display": "",
+          "number": 50,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sat-fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sodium": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "carbs": {
+          "display": "",
+          "number": 14,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fiber": {
+          "display": "",
+          "number": 3,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sugars": {
+          "display": "",
+          "number": 9,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "added-sugars": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "protein": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "iron": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calcium": {
+          "display": "8 mg (4% DV)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "potassium": {
+          "display": "106 mg (15% DV)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "vitamin-d": {
+          "display": "0 mcg (0% DV)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lot-lookup": {
+          "display": "Yes, by UPC; results shown by batch",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lab-limit": {
+          "display": "No limit found on pages reviewed",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "own-limits": {
+          "display": "No limits of its own found",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "beyond-law": {
+          "display": "Yes: published 2024 results early",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "certification": {
+          "display": "Clean Label Project Purity Award (brand states)",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-metal": {
+          "display": "Yes: pesticides and glyphosate",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "recall": {
+          "display": "Recall found: frozen meal, May 2024",
+          "number": null,
+          "finding": "alert",
+          "basis": "Frozen Organic Plant-Rich Meal, Curried Carrots & Beans, 95 units, for possible Listeria monocytogenes.",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-price": {
+          "display": "",
+          "number": 2.73,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-size": {
+          "display": "",
+          "number": 3.2,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-oz": {
+          "display": "",
+          "number": 0.8531,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-100kcal": {
+          "display": "",
+          "number": 5.46,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sold": {
+          "display": "Whole Foods Market; HEB, Hannaford and Kroger family stores also list it",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-url": {
+          "display": "https://ofarm.onceuponafarmorganics.com/c/ZL4M/food-compliance",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-how": {
+          "display": "Look up by UPC; results are shown by batch.",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-access": {
+          "display": "Code needed",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        }
+      }
+    },
+    {
+      "key": "organic-puree-pear-broccoli-pouch",
+      "name": "Organic Pur\u00e9e, Pear Broccoli (pouch)",
+      "short_name": "Cerebelly",
+      "brand": {
+        "key": "cerebelly",
+        "name": "Cerebelly",
+        "short_name": "Cerebelly",
+        "website": "",
+        "logo": "",
+        "is_house_brand": false
+      },
+      "group": null,
+      "color": "",
+      "base": "",
+      "values": {
+        "product": {
+          "display": "Organic Pur\u00e9e, Pear Broccoli (pouch)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "stage": {
+          "display": "Not stated in our sources",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package": {
+          "display": "Pouch, 4 oz",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "refrigerated": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "off-market": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "organic": {
+          "display": "Yes",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-gmo": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredients": {
+          "display": "Organic Broccoli, Organic Pears, Water, Organic Nutrient Blend (Organic Tapioca Fiber, Nutrients Derived From [Chlorella, Kelp, Pumpkin Seeds, Spinach, Sunflower Seeds, Maitake Mushrooms]), DHA Algal Oil",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredient-count": {
+          "display": "",
+          "number": 5,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "serving": {
+          "display": "",
+          "number": 113,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calories": {
+          "display": "",
+          "number": 50,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sat-fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sodium": {
+          "display": "",
+          "number": 25,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "carbs": {
+          "display": "",
+          "number": 14,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fiber": {
+          "display": "",
+          "number": 5,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sugars": {
+          "display": "",
+          "number": 6,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "added-sugars": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "protein": {
+          "display": "",
+          "number": 2,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "iron": {
+          "display": "",
+          "number": 2.3,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calcium": {
+          "display": "29 mg (10% DV)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "potassium": {
+          "display": "236 mg (35% DV)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "vitamin-d": {
+          "display": "3 mcg (30% DV)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "zinc": {
+          "display": "",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "other-nutrients": {
+          "display": "DHA algal oil (amount not given); choline 36 mg (25% DV); vitamin A 47 mcg (10%), vitamin E 4 mg (40%), niacin 2 mg (50%), vitamin B6 0.2 mg (70%), folate 68 mcg DFE (90%), vitamin B12 0.2 mcg (40%), iodine 19 mcg (15%), magnesium 16 mg (20%), selenium 5 mcg (25%), copper 0.1 mg (50%). Front of pack: \"no added sugar, 20% DV iron, DHA & choline\".",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lot-lookup": {
+          "display": "Yes. All lots listed, or type a lot code",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lab-limit": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "own-limits": {
+          "display": "No limits of its own found",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "beyond-law": {
+          "display": "Yes: published every batch from July 2024",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "certification": {
+          "display": "Clean Label Project Purity Award (brand states)",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-metal": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "recall": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-price": {
+          "display": "",
+          "number": 3.99,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-size": {
+          "display": "",
+          "number": 4,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-oz": {
+          "display": "",
+          "number": 0.9975,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-100kcal": {
+          "display": "",
+          "number": 7.98,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sold": {
+          "display": "Whole Foods Market; HEB and Hannaford also list it",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-url": {
+          "display": "https://cerebelly.com/pages/test-results",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-how": {
+          "display": "All lots since July 2024 are listed on one page. You can also type the lot code from the back of the pouch at cerebelly.com/pages/lot-lookup.",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-access": {
+          "display": "Open access",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        }
+      }
+    },
+    {
+      "key": "organic-sweet-potato-spinach-with-olive-oil-pouch",
+      "name": "Organic Sweet Potato & Spinach with Olive Oil (pouch)",
+      "short_name": "Serenity Kids",
+      "brand": {
+        "key": "serenity-kids",
+        "name": "Serenity Kids",
+        "short_name": "Serenity Kids",
+        "website": "",
+        "logo": "",
+        "is_house_brand": false
+      },
+      "group": null,
+      "color": "",
+      "base": "",
+      "values": {
+        "product": {
+          "display": "Organic Sweet Potato & Spinach with Olive Oil (pouch)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "stage": {
+          "display": "6+ months (retailer listing)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package": {
+          "display": "Pouch, 3.5 oz",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "storage": {
+          "display": "Refrigerate after opening; serve within 24 hours",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "refrigerated": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "off-market": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "organic": {
+          "display": "Yes",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-gmo": {
+          "display": "Yes",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredients": {
+          "display": "Organic Sweet Potato, Organic Spinach, Water, Organic Olive Oil",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredient-count": {
+          "display": "",
+          "number": 4,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "serving": {
+          "display": "",
+          "number": 99,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calories": {
+          "display": "",
+          "number": 100,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fat": {
+          "display": "",
+          "number": 5,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sat-fat": {
+          "display": "",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sodium": {
+          "display": "",
+          "number": 35,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "carbs": {
+          "display": "",
+          "number": 13,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fiber": {
+          "display": "",
+          "number": 2,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sugars": {
+          "display": "",
+          "number": 4,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "added-sugars": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "protein": {
+          "display": "",
+          "number": 2,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "iron": {
+          "display": "",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calcium": {
+          "display": "41 mg (15% DV)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "potassium": {
+          "display": "205 mg (30% DV)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "vitamin-d": {
+          "display": "0 mcg (0% DV)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lot-lookup": {
+          "display": "Yes, listed by batch under each product",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lab-limit": {
+          "display": "Reports below 1 ppb",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "own-limits": {
+          "display": "No limits of its own found",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "beyond-law": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "certification": {
+          "display": "Clean Label Project certificate",
+          "number": null,
+          "finding": "found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-metal": {
+          "display": "Claims only, no results found",
+          "number": null,
+          "finding": "not_found",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "recall": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-price": {
+          "display": "",
+          "number": 2.79,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-size": {
+          "display": "",
+          "number": 3.5,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-oz": {
+          "display": "",
+          "number": 0.7971,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-100kcal": {
+          "display": "",
+          "number": 2.79,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sold": {
+          "display": "HEB; Lowes Foods, Kroger and Whole Foods also list it",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-url": {
+          "display": "https://results.myserenitykids.com/c/MYB6/ab899",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-how": {
+          "display": "Results are listed by batch under each product.",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-access": {
+          "display": "Code needed",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        }
+      }
+    },
+    {
+      "key": "stage-1-pear-4-oz-cups-2-count",
+      "name": "Stage 1 Pear (4 oz cups, 2 count)",
+      "short_name": "Parent's Choice",
+      "brand": {
+        "key": "parents-choice",
+        "name": "Parent's Choice",
+        "short_name": "Parent's Choice",
+        "website": "",
+        "logo": "",
+        "is_house_brand": false
+      },
+      "group": null,
+      "color": "",
+      "base": "",
+      "values": {
+        "product": {
+          "display": "Stage 1 Pear (4 oz cups, 2 count)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "stage": {
+          "display": "Stage 1 (Walmart listing title)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package": {
+          "display": "Cup, 4 oz",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "storage": {
+          "display": "Resealable cups; refrigerate after opening; use within two days",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "refrigerated": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "off-market": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "organic": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-gmo": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredients": {
+          "display": "Pear Puree, Water, Lemon Juice Concentrate",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredient-count": {
+          "display": "",
+          "number": 3,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "serving": {
+          "display": "",
+          "number": 113,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calories": {
+          "display": "",
+          "number": 80,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sat-fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sodium": {
+          "display": "",
+          "number": 10,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "carbs": {
+          "display": "",
+          "number": 19,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fiber": {
+          "display": "",
+          "number": 2,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sugars": {
+          "display": "",
+          "number": 17,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "added-sugars": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "protein": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "iron": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calcium": {
+          "display": "4% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "potassium": {
+          "display": "10% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "vitamin-d": {
+          "display": "0% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lot-lookup": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lab-limit": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "own-limits": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "beyond-law": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "certification": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-metal": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "recall": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-price": {
+          "display": "",
+          "number": 0.735,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-size": {
+          "display": "",
+          "number": 4,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-oz": {
+          "display": "",
+          "number": 0.1837,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-100kcal": {
+          "display": "",
+          "number": 0.9187,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sold": {
+          "display": "Walmart only (private label)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-how": {
+          "display": "Look for the QR code on the package, or check the retailer's product page.",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-access": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        }
+      }
+    },
+    {
+      "key": "baby-food-tub-apple-4-oz-stage-1",
+      "name": "Baby Food Tub, Apple, 4 oz (Stage 1)",
+      "short_name": "Good & Gather",
+      "brand": {
+        "key": "good-gather-baby",
+        "name": "Good & Gather Baby",
+        "short_name": "Good & Gather",
+        "website": "",
+        "logo": "",
+        "is_house_brand": false
+      },
+      "group": null,
+      "color": "",
+      "base": "",
+      "values": {
+        "product": {
+          "display": "Baby Food Tub, Apple, 4 oz (Stage 1)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "stage": {
+          "display": "Stage 1, 6 months and up (Target page)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package": {
+          "display": "Tub, 4 oz",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "refrigerated": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "off-market": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "organic": {
+          "display": "No",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-gmo": {
+          "display": "Yes",
+          "number": 1,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredients": {
+          "display": "Apple Puree, Water, Lemon Juice Concentrate",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "ingredient-count": {
+          "display": "",
+          "number": 3,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "serving": {
+          "display": "",
+          "number": 113,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calories": {
+          "display": "",
+          "number": 70,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sat-fat": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sodium": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "carbs": {
+          "display": "",
+          "number": 17,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "fiber": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sugars": {
+          "display": "",
+          "number": 16,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "added-sugars": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "protein": {
+          "display": "",
+          "number": 0.5,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "iron": {
+          "display": "",
+          "number": 0,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "calcium": {
+          "display": "0% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "potassium": {
+          "display": "8% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "vitamin-d": {
+          "display": "0% DV",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lot-lookup": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lab-limit": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "own-limits": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "beyond-law": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "certification": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "non-metal": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": "unverified",
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "recall": {
+          "display": "Recall found: Pea, Zucchini, Kale & Thyme pur\u00e9e tub, March 2025",
+          "number": null,
+          "finding": "alert",
+          "basis": "FDA Class II recall of about 25,600 units (lots 4167 and 4169) for elevated lead, made by Fruselva for Target.",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-price": {
+          "display": "",
+          "number": 0.79,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "package-size": {
+          "display": "",
+          "number": 4,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-oz": {
+          "display": "",
+          "number": 0.1975,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "price-100kcal": {
+          "display": "",
+          "number": 1.1286,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "sold": {
+          "display": "Target only (private label)",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-how": {
+          "display": "Look for the QR code on the package, or check the retailer's product page.",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        },
+        "lookup-access": {
+          "display": "Not yet verified",
+          "number": null,
+          "finding": null,
+          "basis": "",
+          "confidence": null,
+          "sources": [],
+          "corrected": false,
+          "calculated": false
+        }
+      }
+    }
+  ],
+  "rankings": [
+    {
+      "key": "price",
+      "label": "Lowest price",
+      "explanation": "Price per ounce from one retailer listing for each brand, taken October 15, 2026.",
+      "sorts_by": {
+        "kind": "value",
+        "attribute": "price-oz",
+        "section": null,
+        "require_found": null
+      },
+      "directions": [
+        "asc"
+      ],
+      "precision": 2,
+      "results": [
+        {
+          "product": "stage-1-pear-4-oz-cups-2-count",
+          "rank": 1,
+          "value": 0.1837,
+          "sort": [
+            0.1837
+          ],
+          "text": "$0.18 per oz"
+        },
+        {
+          "product": "baby-food-tub-apple-4-oz-stage-1",
+          "rank": 2,
+          "value": 0.1975,
+          "sort": [
+            0.1975
+          ],
+          "text": "$0.20 per oz"
+        },
+        {
+          "product": "1st-foods-natural-pear-stage-1-jar",
+          "rank": 3,
+          "value": 0.3175,
+          "sort": [
+            0.3175
+          ],
+          "text": "$0.32 per oz"
+        },
+        {
+          "product": "organics-stage-1-pear-jar",
+          "rank": 4,
+          "value": 0.39,
+          "sort": [
+            0.39
+          ],
+          "text": "$0.39 per oz"
+        },
+        {
+          "product": "stage-1-just-peaches-pouch",
+          "rank": 4,
+          "value": 0.3943,
+          "sort": [
+            0.3943
+          ],
+          "text": "$0.39 per oz"
+        },
+        {
+          "product": "organics-clearly-crafted-stage-1-pears-jar",
+          "rank": 6,
+          "value": 0.405,
+          "sort": [
+            0.405
+          ],
+          "text": "$0.41 per oz"
+        },
+        {
+          "product": "organic-stage-1-apples-jar",
+          "rank": 7,
+          "value": 0.5225,
+          "sort": [
+            0.5225
+          ],
+          "text": "$0.52 per oz"
+        },
+        {
+          "product": "organic-sweet-potato-spinach-with-olive-oil-pouch",
+          "rank": 8,
+          "value": 0.7971,
+          "sort": [
+            0.7971
+          ],
+          "text": "$0.80 per oz"
+        },
+        {
+          "product": "babyblends-stage-1-pear-single-ingredient-organic",
+          "rank": 9,
+          "value": 0.83,
+          "sort": [
+            0.83
+          ],
+          "text": "$0.83 per oz"
+        },
+        {
+          "product": "organic-stage-2-pear-fruit-blend-pear-with-ginger-cold-pressed-pouch",
+          "rank": 10,
+          "value": 0.8531,
+          "sort": [
+            0.8531
+          ],
+          "text": "$0.85 per oz"
+        },
+        {
+          "product": "organic-puree-pear-broccoli-pouch",
+          "rank": 11,
+          "value": 0.9975,
+          "sort": [
+            0.9975
+          ],
+          "text": "$1.00 per oz"
+        }
+      ]
+    },
+    {
+      "key": "sugar",
+      "label": "Lowest sugar",
+      "explanation": "Total sugars from the label, compared per 100 g because serving sizes differ.",
+      "sorts_by": {
+        "kind": "ratio",
+        "attribute": "sugars",
+        "section": null,
+        "require_found": null
+      },
+      "directions": [
+        "asc"
+      ],
+      "precision": 2,
+      "results": [
+        {
+          "product": "organic-sweet-potato-spinach-with-olive-oil-pouch",
+          "rank": 1,
+          "value": 4.0404,
+          "sort": [
+            4.0404
+          ],
+          "text": "4.0 g per 100 g (4 g in a 99 g serving)"
+        },
+        {
+          "product": "organic-puree-pear-broccoli-pouch",
+          "rank": 2,
+          "value": 5.3097,
+          "sort": [
+            5.3097
+          ],
+          "text": "5.3 g per 100 g (6 g in a 113 g serving)"
+        },
+        {
+          "product": "stage-1-just-peaches-pouch",
+          "rank": 3,
+          "value": 9.0909,
+          "sort": [
+            9.0909
+          ],
+          "text": "9.1 g per 100 g (9 g in a 99 g serving)"
+        },
+        {
+          "product": "organics-stage-1-pear-jar",
+          "rank": 4,
+          "value": 9.7345,
+          "sort": [
+            9.7345
+          ],
+          "text": "9.7 g per 100 g (11 g in a 113 g serving)"
+        },
+        {
+          "product": "organics-clearly-crafted-stage-1-pears-jar",
+          "rank": 4,
+          "value": 9.7345,
+          "sort": [
+            9.7345
+          ],
+          "text": "9.7 g per 100 g (11 g in a 113 g serving)"
+        },
+        {
+          "product": "babyblends-stage-1-pear-single-ingredient-organic",
+          "rank": 4,
+          "value": 9.7345,
+          "sort": [
+            9.7345
+          ],
+          "text": "9.7 g per 100 g (11 g in a 113 g serving)"
+        },
+        {
+          "product": "organic-stage-2-pear-fruit-blend-pear-with-ginger-cold-pressed-pouch",
+          "rank": 7,
+          "value": 9.8901,
+          "sort": [
+            9.8901
+          ],
+          "text": "9.9 g per 100 g (9 g in a 91 g serving)"
+        },
+        {
+          "product": "1st-foods-natural-pear-stage-1-jar",
+          "rank": 8,
+          "value": 10.6195,
+          "sort": [
+            10.6195
+          ],
+          "text": "10.6 g per 100 g (12 g in a 113 g serving)"
+        },
+        {
+          "product": "organic-stage-1-apples-jar",
+          "rank": 9,
+          "value": 13.2743,
+          "sort": [
+            13.2743
+          ],
+          "text": "13.3 g per 100 g (15 g in a 113 g serving; 3 g added)"
+        },
+        {
+          "product": "baby-food-tub-apple-4-oz-stage-1",
+          "rank": 10,
+          "value": 14.1593,
+          "sort": [
+            14.1593
+          ],
+          "text": "14.2 g per 100 g (16 g in a 113 g serving)"
+        },
+        {
+          "product": "stage-1-pear-4-oz-cups-2-count",
+          "rank": 11,
+          "value": 15.0442,
+          "sort": [
+            15.0442
+          ],
+          "text": "15.0 g per 100 g (17 g in a 113 g serving)"
+        }
+      ]
+    },
+    {
+      "key": "simple",
+      "label": "Simplest ingredients",
+      "explanation": "Fewest ingredients, then no added sugars, then USDA Organic.",
+      "sorts_by": {
+        "kind": "value",
+        "attribute": "ingredient-count",
+        "section": null,
+        "require_found": null
+      },
+      "directions": [
+        "asc",
+        "asc",
+        "desc"
+      ],
+      "precision": 2,
+      "results": [
+        {
+          "product": "organics-stage-1-pear-jar",
+          "rank": 1,
+          "value": 1,
+          "sort": [
+            1,
+            0,
+            1
+          ],
+          "text": "**1 ingredient:** Organic Pears"
+        },
+        {
+          "product": "babyblends-stage-1-pear-single-ingredient-organic",
+          "rank": 1,
+          "value": 1,
+          "sort": [
+            1,
+            0,
+            1
+          ],
+          "text": "**1 ingredient:** Pear*. *Organic"
+        },
+        {
+          "product": "stage-1-just-peaches-pouch",
+          "rank": 1,
+          "value": 1,
+          "sort": [
+            1,
+            0,
+            1
+          ],
+          "text": "**1 ingredient:** Organic Peach Puree"
+        },
+        {
+          "product": "organic-stage-2-pear-fruit-blend-pear-with-ginger-cold-pressed-pouch",
+          "rank": 4,
+          "value": 2,
+          "sort": [
+            2,
+            0,
+            1
+          ],
+          "text": "**2 ingredients:** Organic Pear, Organic Ginger"
+        },
+        {
+          "product": "1st-foods-natural-pear-stage-1-jar",
+          "rank": 5,
+          "value": 2,
+          "sort": [
+            2,
+            0,
+            0
+          ],
+          "text": "**2 ingredients:** Pears, Vitamin C (Ascorbic Acid)"
+        },
+        {
+          "product": "organics-clearly-crafted-stage-1-pears-jar",
+          "rank": 6,
+          "value": 3,
+          "sort": [
+            3,
+            0,
+            1
+          ],
+          "text": "**3 ingredients:** Organic Pear Puree, <1% of: Organic Lemon Juice Concentrate, Ascorbic Acid to Preserve Freshness"
+        },
+        {
+          "product": "baby-food-tub-apple-4-oz-stage-1",
+          "rank": 7,
+          "value": 3,
+          "sort": [
+            3,
+            0,
+            0
+          ],
+          "text": "**3 ingredients:** Apple Puree, Water, Lemon Juice Concentrate"
+        },
+        {
+          "product": "stage-1-pear-4-oz-cups-2-count",
+          "rank": 7,
+          "value": 3,
+          "sort": [
+            3,
+            0,
+            0
+          ],
+          "text": "**3 ingredients:** Pear Puree, Water, Lemon Juice Concentrate"
+        },
+        {
+          "product": "organic-sweet-potato-spinach-with-olive-oil-pouch",
+          "rank": 9,
+          "value": 4,
+          "sort": [
+            4,
+            0,
+            1
+          ],
+          "text": "**4 ingredients:** Organic Sweet Potato, Organic Spinach, Water, Organic Olive Oil"
+        },
+        {
+          "product": "organic-stage-1-apples-jar",
+          "rank": 10,
+          "value": 4,
+          "sort": [
+            4,
+            3,
+            1
+          ],
+          "text": "**4 ingredients:** Organic Apple Puree Concentrate, Water, Ascorbic Acid, Citric Acid"
+        },
+        {
+          "product": "organic-puree-pear-broccoli-pouch",
+          "rank": 11,
+          "value": 5,
+          "sort": [
+            5,
+            0,
+            1
+          ],
+          "text": "**5 ingredients:** Organic Broccoli, Organic Pears, Water, Organic Nutrient Blend (Organic Tapioca Fiber, Nutrients Derived From [Chlorella, Kelp, Pumpkin Seeds, Spinach, Sunflower Seeds, Maitake Mushrooms]), DHA Algal Oil"
+        }
+      ]
+    },
+    {
+      "key": "lot",
+      "label": "Batch test results",
+      "explanation": "Brands whose own pages let you look up test results for a batch. Open means no code is needed; code needed means you enter something printed on the package. Brands that tie are ordered by how many of the testing facts we found.",
+      "sorts_by": {
+        "kind": "value",
+        "attribute": "lookup-access",
+        "section": null,
+        "require_found": "lot-lookup"
+      },
+      "directions": [
+        "asc",
+        "desc"
+      ],
+      "precision": 2,
+      "results": [
+        {
+          "product": "babyblends-stage-1-pear-single-ingredient-organic",
+          "rank": 1,
+          "value": 1,
+          "sort": [
+            1,
+            6
+          ],
+          "text": "Open access. Find your product by scrolling the catalog or searching by name; no lot code is required (Little Spoon, April 2026)."
+        },
+        {
+          "product": "organic-puree-pear-broccoli-pouch",
+          "rank": 2,
+          "value": 1,
+          "sort": [
+            1,
+            3
+          ],
+          "text": "Open access. All lots since July 2024 are listed on one page. You can also type the lot code from the back of the pouch at cerebelly.com/pages/lot-lookup."
+        },
+        {
+          "product": "stage-1-just-peaches-pouch",
+          "rank": 2,
+          "value": 1,
+          "sort": [
+            1,
+            3
+          ],
+          "text": "Open access. An open table listing each batch by best-before date and UPC."
+        },
+        {
+          "product": "organic-stage-2-pear-fruit-blend-pear-with-ginger-cold-pressed-pouch",
+          "rank": 4,
+          "value": 2,
+          "sort": [
+            2,
+            4
+          ],
+          "text": "Code needed. Look up by UPC; results are shown by batch."
+        },
+        {
+          "product": "organics-stage-1-pear-jar",
+          "rank": 5,
+          "value": 2,
+          "sort": [
+            2,
+            3
+          ],
+          "text": "Code needed. Scan the QR code on the package, or use the results page."
+        },
+        {
+          "product": "organic-sweet-potato-spinach-with-olive-oil-pouch",
+          "rank": 5,
+          "value": 2,
+          "sort": [
+            2,
+            3
+          ],
+          "text": "Code needed. Results are listed by batch under each product."
+        },
+        {
+          "product": "1st-foods-natural-pear-stage-1-jar",
+          "rank": 7,
+          "value": 2,
+          "sort": [
+            2,
+            2
+          ],
+          "text": "Code needed. Results by UPC and batch number; Gerber also points to a QR code on the package."
+        },
+        {
+          "product": "organics-clearly-crafted-stage-1-pears-jar",
+          "rank": 7,
+          "value": 2,
+          "sort": [
+            2,
+            2
+          ],
+          "text": "Code needed. Happy Family's product checker."
+        },
+        {
+          "product": "organic-stage-1-apples-jar",
+          "rank": 9,
+          "value": 2,
+          "sort": [
+            2,
+            1
+          ],
+          "text": "Code needed. Search by product."
+        },
+        {
+          "product": "baby-food-tub-apple-4-oz-stage-1",
+          "rank": null,
+          "value": null,
+          "sort": [
+            3,
+            0
+          ],
+          "text": "Not yet verified"
+        },
+        {
+          "product": "stage-1-pear-4-oz-cups-2-count",
+          "rank": null,
+          "value": null,
+          "sort": [
+            3,
+            0
+          ],
+          "text": "Not yet verified"
+        }
+      ]
+    },
+    {
+      "key": "test",
+      "label": "Transparency & testing",
+      "explanation": "Counts the six testing facts we confirmed for each brand. A brand with many facts not yet verified can rank low only because we could not check them.",
+      "sorts_by": {
+        "kind": "count_found",
+        "attribute": null,
+        "section": "testing",
+        "require_found": null
+      },
+      "directions": [
+        "desc"
+      ],
+      "precision": 2,
+      "results": [
+        {
+          "product": "babyblends-stage-1-pear-single-ingredient-organic",
+          "rank": 1,
+          "value": 6,
+          "sort": [
+            6
+          ],
+          "text": "6 of 6 verified"
+        },
+        {
+          "product": "organic-stage-2-pear-fruit-blend-pear-with-ginger-cold-pressed-pouch",
+          "rank": 2,
+          "value": 4,
+          "sort": [
+            4
+          ],
+          "text": "4 of 6 verified"
+        },
+        {
+          "product": "organics-stage-1-pear-jar",
+          "rank": 3,
+          "value": 3,
+          "sort": [
+            3
+          ],
+          "text": "3 of 6 verified; 1 not yet verified"
+        },
+        {
+          "product": "organic-puree-pear-broccoli-pouch",
+          "rank": 3,
+          "value": 3,
+          "sort": [
+            3
+          ],
+          "text": "3 of 6 verified; 2 not yet verified"
+        },
+        {
+          "product": "stage-1-just-peaches-pouch",
+          "rank": 3,
+          "value": 3,
+          "sort": [
+            3
+          ],
+          "text": "3 of 6 verified; 1 not yet verified"
+        },
+        {
+          "product": "organic-sweet-potato-spinach-with-olive-oil-pouch",
+          "rank": 3,
+          "value": 3,
+          "sort": [
+            3
+          ],
+          "text": "3 of 6 verified; 1 not yet verified"
+        },
+        {
+          "product": "1st-foods-natural-pear-stage-1-jar",
+          "rank": 7,
+          "value": 2,
+          "sort": [
+            2
+          ],
+          "text": "2 of 6 verified; 2 not yet verified"
+        },
+        {
+          "product": "organics-clearly-crafted-stage-1-pears-jar",
+          "rank": 7,
+          "value": 2,
+          "sort": [
+            2
+          ],
+          "text": "2 of 6 verified"
+        },
+        {
+          "product": "organic-stage-1-apples-jar",
+          "rank": 9,
+          "value": 1,
+          "sort": [
+            1
+          ],
+          "text": "1 of 6 verified"
+        },
+        {
+          "product": "baby-food-tub-apple-4-oz-stage-1",
+          "rank": null,
+          "value": null,
+          "sort": [
+            0
+          ],
+          "text": "0 of 6 verified; 6 not yet verified"
+        },
+        {
+          "product": "stage-1-pear-4-oz-cups-2-count",
+          "rank": null,
+          "value": null,
+          "sort": [
+            0
+          ],
+          "text": "0 of 6 verified; 6 not yet verified"
+        }
+      ]
+    }
+  ],
+  "recalls": [
+    {
+      "brand": "Once Upon a Farm",
+      "brand_key": "once-upon-a-farm",
+      "product": "Organic Plant-Rich Meal, Curried Carrots & Beans, frozen 3.5 oz pouch",
+      "when": "May 2026",
+      "date": "2026-05-01",
+      "reason": "Possible Listeria monocytogenes",
+      "url": "https://www.foodsafetynews.com/2024/06/baby-food-recalled-over-listeria-concerns/"
+    },
+    {
+      "brand": "Good & Gather Baby",
+      "brand_key": "good-gather-baby",
+      "product": "Pea, Zucchini, Kale & Thyme vegetable pur\u00e9e tub",
+      "when": "March 2026",
+      "date": "2026-03-01",
+      "reason": "Lead (FDA Class II recall)",
+      "url": "https://www.foodsafetynews.com/2025/04/baby-food-sold-at-target-recalled-because-of-lead-contamination/"
+    },
+    {
+      "brand": "Gerber",
+      "brand_key": "gerber",
+      "product": "Arrowroot Biscuits, 5.5 oz snack for babies",
+      "when": "January 2026",
+      "date": "2026-01-01",
+      "reason": "Possible soft plastic or paper pieces from a flour supplier",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gerber-products-company-announces-voluntary-recall-limited-batches-arrowroot-biscuits-out-abundance"
+    }
+  ],
+  "glossary": [
+    {
+      "key": "n-organic",
+      "kind": "nutrient",
+      "name": "USDA Organic",
+      "what_it_is": "A product meets strict [U.S. organic standards](https://www.ams.usda.gov/rules-regulations/organic/labeling) for how crops are grown.",
+      "why_used": "Certified products must contain at least 95% organic ingredients (excluding water and salt) are free from GMOs, artificial colors, flavors, preservatives, growth hormones, and antibiotics. Organic farms and businesses must be certified and inspected by [USDA-accredited certifiers](https://www.ams.usda.gov/resources/organic-certifying-agents).",
+      "rows": [
+        "organic"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-ingredients",
+      "kind": "nutrient",
+      "name": "Ingredients",
+      "what_it_is": "A list of foods used to make a product.",
+      "why_used": "Ingredients are listed in [descending order by weight](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.4), from the ingredient used in the greatest amount to the least.",
+      "rows": [
+        "ingredients"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-serving",
+      "kind": "nutrient",
+      "name": "Serving size",
+      "what_it_is": "The amount of food that the nutrition information on the label is based on.",
+      "why_used": "Serving sizes are [based on the amount people typically eat](https://www.fda.gov/food/nutrition-facts-label/serving-size-nutrition-facts-label), not how much they should consume. One package can contain one or multiple servings.",
+      "rows": [
+        "serving"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-calories",
+      "kind": "nutrient",
+      "name": "Calories",
+      "what_it_is": "A unit of energy in food.",
+      "why_used": "The calories listed on a food label refers to [all the \u201cenergy\u201d](https://www.fda.gov/food/nutrition-facts-label/calories-nutrition-facts-label) you get from all the macronutrients (carbohydrate, fat, protein) in one serving.",
+      "rows": [
+        "calories"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-fat",
+      "kind": "nutrient",
+      "name": "Total fat",
+      "what_it_is": "The amount of fat in one serving of food.",
+      "why_used": "[Supplies energy, cushions organs](https://nigms.nih.gov/biobeat/2024/01/what-do-fats-do-in-the-body), and helps absorb fat-soluble vitamins. Fat is especially important during a baby's first year of life to support [rapid growth, brain development, and organ development](https://www.ncbi.nlm.nih.gov/books/NBK560758/).",
+      "rows": [
+        "fat"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-sat-fat",
+      "kind": "nutrient",
+      "name": "Saturated fat",
+      "what_it_is": "A type of fat with single bonds between carbon atoms that are fully saturated with hydrogen atoms. Saturated fats are typically solid at room temperature.",
+      "why_used": "Provides energy and is included in the Total Fat value on the Nutrition Facts label. Children under age two need dietary fat to support [growth and development](https://www.ncbi.nlm.nih.gov/books/NBK560758/), so saturated fat does not need to be restricted during this stage.",
+      "rows": [
+        "sat-fat"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-sodium",
+      "kind": "nutrient",
+      "name": "Sodium",
+      "what_it_is": "A mineral regulated by the kidneys.",
+      "why_used": "Helps [balance fluids](https://medlineplus.gov/sodium.html) and helps with the function of nerves and muscles. Babies have [developing kidneys](https://www.sciencedirect.com/science/article/pii/S0929693X23001562?via%3Dihub), so it's a good idea to limit foods with added sodium and avoid adding salt when preparing their food. For babies, the adequate intake (AI) for sodium is [370 mg per day](https://www.ncbi.nlm.nih.gov/books/NBK545436/).",
+      "rows": [
+        "sodium"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-carbs",
+      "kind": "nutrient",
+      "name": "Total carbohydrate",
+      "what_it_is": "The amount of carbohydrates in one serving of food.",
+      "why_used": "Carbohydrates are a macronutrient that includes sugars, starches, and fiber. They provide energy to the [body's cells, tissues, and organs](https://medlineplus.gov/carbohydrates.html) and support growth and development. In baby food, carbohydrates come from a variety of sources, including fruits, vegetables, dairy, and whole grains.",
+      "rows": [
+        "carbs"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-fiber",
+      "kind": "nutrient",
+      "name": "Dietary fiber",
+      "what_it_is": "A [type of carbohydrate](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/fiber) found in plant foods that cannot be digested.",
+      "why_used": "Supports digestion, satiety, healthy cholesterol levels, and gut health. Whole fruits, vegetables, legumes, and whole grains are good sources of fiber. Highly processed foods may contain less fiber, especially when the fiber-rich parts of the food have been removed.",
+      "rows": [
+        "fiber"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-sugars",
+      "kind": "nutrient",
+      "name": "Total sugars",
+      "what_it_is": "The amount of [sugars in one serving of food](https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label).",
+      "why_used": "Includes both naturally occurring sugars, such as those found in fruit and dairy products, and added sugars. While naturally occurring sugars are part of many nutritious foods, babies and children under 2 should [avoid foods with added sugars](https://www.healthychildren.org/English/healthy-living/nutrition/Pages/How-to-Reduce-Added-Sugar-in-Your-Childs-Diet.aspx).",
+      "rows": [
+        "sugars"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-added-sugars",
+      "kind": "nutrient",
+      "name": "Added sugars",
+      "what_it_is": "The amount of sugars that are [added to a food during food processing](https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label).",
+      "why_used": "Includes cane sugar, syrups, honey, maple syrup, concentrated fruit juice or puree, and other sources of added sugar. Babies and children under 2 should [avoid foods with added sugars](https://www.healthychildren.org/English/healthy-living/nutrition/Pages/How-to-Reduce-Added-Sugar-in-Your-Childs-Diet.aspx).",
+      "rows": [
+        "added-sugars"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-protein",
+      "kind": "nutrient",
+      "name": "Protein",
+      "what_it_is": "A macronutrient made up of amino acids that supports growth.",
+      "why_used": "Helps build and maintain [muscles, bones, and skin](https://medlineplus.gov/dietaryproteins.html) and serves as [hormones and enzymes,](https://www.ncbi.nlm.nih.gov/books/NBK555990/) which regulate essential body functions. Protein comes from both animal sources, such as meat, poultry, eggs, fish, and dairy, and plant sources, such as legumes and whole grains. Babies 6 to 12 months need about 11 g of protein per day, which come from both breast milk/formula and solid foods.",
+      "rows": [
+        "protein"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-iron",
+      "kind": "nutrient",
+      "name": "Iron",
+      "what_it_is": "A mineral that supports healthy growth.",
+      "why_used": "Supports physical growth, neurological development, cell function, and [hormone production](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/). Full-term infants usually have enough stored iron for about the first 4 to 6 months, after which they start to gradually deplete. To support healthy growth and development, babies 7 to 12 months need about [11 mg per day](https://www.ncbi.nlm.nih.gov/books/NBK545442/table/appJ_tab3/?report=objectonly). Offering iron-rich foods, such as meat, beans, lentils, and iron-fortified infant cereals, helps meet their needs.",
+      "rows": [
+        "iron"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-calcium",
+      "kind": "nutrient",
+      "name": "Calcium",
+      "what_it_is": "A mineral found in the body in some foods.",
+      "why_used": "[Supports bone and teeth](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/). Babies get calcium from breast milk/formula and foods such as yogurt, cheese, kale, and broccoli. While milk is a good source of calcium, it should not be offered as a beverage for babies under 12 months.",
+      "rows": [
+        "calcium"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-potassium",
+      "kind": "nutrient",
+      "name": "Potassium",
+      "what_it_is": "A mineral found in the body and in many foods.",
+      "why_used": "Supports [kidney and heart function, muscle contraction, and the nerve system](https://ods.od.nih.gov/factsheets/Potassium-Consumer/). Potassium is found in many foods, such as fruits and vegetables, legumes, nuts, yogurt, meat, and chicken.",
+      "rows": [
+        "potassium"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-vitamin-d",
+      "kind": "nutrient",
+      "name": "Vitamin D",
+      "what_it_is": "A fat-soluble vitamin.",
+      "why_used": "Supports [bone health, nerve function, and the immune system](https://ods.od.nih.gov/factsheets/VitaminD-Consumer/). Vitamin D is naturally found in relatively few foods, so supplements are an important source for babies. Babies under 12 months need 400 IU per day.",
+      "rows": [
+        "vitamin-d"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-vitamin-c",
+      "kind": "nutrient",
+      "name": "Vitamin C",
+      "what_it_is": "A water-soluble vitamin.",
+      "why_used": "Serves as an [antioxidant and supports collagen production, iron absorption, and wound healing](https://ods.od.nih.gov/factsheets/VitaminC-Consumer/). Vitamin C is found in citrus fruits, kiwi, red bell pepper, broccoli, strawberries, and potatoes. It\u2019s also used as a natural preservative in baby food in the form of ascorbic acid, which helps maintain freshness and prevent browning.",
+      "rows": [
+        "vitamin-c"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-zinc",
+      "kind": "nutrient",
+      "name": "Zinc",
+      "what_it_is": "A mineral found in our body in some foods.",
+      "why_used": "Supports [growth and immune function](https://ods.od.nih.gov/factsheets/Zinc-Consumer/). It\u2019s found in food such as oysters, meat, fish, shellfish, beans, nuts, and whole grains.",
+      "rows": [
+        "zinc"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "n-dv",
+      "kind": "nutrient",
+      "name": "% Daily Value (%DV)",
+      "what_it_is": "The percentage of the [Daily Value (DV)](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels) for a nutrient provided by a single serving of food or dietary supplement.",
+      "why_used": "Helps you understand how much a serving contributes to your daily nutrient needs. Nutrient needs vary by [age and sex](https://ods.od.nih.gov/HealthInformation/dailyvalues.aspx).",
+      "rows": [],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "puree",
+      "kind": "ingredient",
+      "name": "Fruit and vegetable pur\u00e9e",
+      "what_it_is": "Fruit or vegetables cooked and blended until smooth.",
+      "why_used": "The main ingredient of most baby foods. Labels name it, for example pear, apple, peach, broccoli, sweet potato or spinach.",
+      "rows": [
+        "ingredients"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "water",
+      "kind": "ingredient",
+      "name": "Water",
+      "what_it_is": "Plain water added to the pur\u00e9e.",
+      "why_used": "Makes the texture thinner and smoother.",
+      "rows": [
+        "ingredients"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "lemon-juice",
+      "kind": "ingredient",
+      "name": "Lemon juice concentrate",
+      "what_it_is": "Lemon juice with most of its water removed.",
+      "why_used": "Added in small amounts to keep fruit from turning brown and to keep the taste fresh.",
+      "rows": [
+        "ingredients"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "ascorbic-acid",
+      "kind": "ingredient",
+      "name": "Ascorbic acid (vitamin C)",
+      "what_it_is": "Vitamin C. The label may say \"ascorbic acid\" or \"vitamin C\".",
+      "why_used": "Added to keep fruit from browning, and it adds vitamin C.",
+      "rows": [
+        "ingredients"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "citric-acid",
+      "kind": "ingredient",
+      "name": "Citric acid",
+      "what_it_is": "An acid found naturally in citrus fruit. The kind added to food is usually made by fermentation.",
+      "why_used": "Added to keep the taste fresh and help preserve the food.",
+      "rows": [
+        "ingredients"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "olive-oil",
+      "kind": "ingredient",
+      "name": "Olive oil",
+      "what_it_is": "Oil pressed from olives.",
+      "why_used": "Adds fat, which gives babies energy, to savory pur\u00e9es.",
+      "rows": [
+        "ingredients"
+      ],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "dha-algal-oil",
+      "kind": "other",
+      "name": "DHA algal oil",
+      "what_it_is": "An oil from algae that contains DHA, an omega-3 fat.",
+      "why_used": "DHA is found in brain and eye tissue. Some baby foods add it; the label may not say how much.",
+      "rows": [],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "x-dha",
+      "kind": "other",
+      "name": "DHA",
+      "what_it_is": "Docosahexaenoic acid, or DHA, is an essential omega-3 polyunsaturated fat.",
+      "why_used": "Supports [brain and eye development](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/) and [naturally found in breast milk](https://pmc.ncbi.nlm.nih.gov/articles/PMC6683022/). DHA is found in fatty fish (like sardines and salmon), walnuts, chia seeds, flaxseed, hemp seeds, and algae oil.",
+      "rows": [],
+      "show_sources": true,
+      "sources": []
+    },
+    {
+      "key": "x-choline",
+      "kind": "other",
+      "name": "Choline",
+      "what_it_is": "An essential nutrient that must be supplied by the food we eat (though small amounts are made in the liver).",
+      "why_used": "[Used by our brain and nervous system](https://ods.od.nih.gov/factsheets/Choline-Consumer/) to regulate memory, mood, muscle control, and also forms cell membranes and supports cognitive health. Choline is found in eggs, meat, fish, chicken, dairy products, cruciferous vegetables, beans, nuts, and whole grains.",
+      "rows": [],
+      "show_sources": true,
+      "sources": []
+    }
+  ],
+  "sources": [],
+  "labels": {
+    "finding": {
+      "found": "Found",
+      "partial": "Partly",
+      "not_found": "Not found",
+      "clear": "Clear",
+      "unverified": "Not yet verified",
+      "alert": "Alert"
+    },
+    "confidence": {
+      "confirmed": "Confirmed on the brand's page or record",
+      "brand": "Stated by the brand",
+      "reported": "Reported by an independent source",
+      "certificate": "Certificate issued by the certifier"
+    },
+    "source_type": {
+      "first_party": "Brand (first-party)",
+      "third_party": "Independent (third-party)",
+      "retailer": "Retailer listing",
+      "official": "Official record (e.g. FDA)"
+    },
+    "glossary_kind": {
+      "nutrient": "Nutrient",
+      "ingredient": "Ingredient",
+      "other": "Other added ingredient"
+    }
+  }
+}
